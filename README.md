@@ -30,22 +30,25 @@
 
 **Design & Creative Tools**
 
-<p>
-  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
-  <img src="https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" />
-  <img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white" />
+<p align="left">
+  <img src="https://cdn.simpleicons.org/figma/F24E1E" width="45" height="45" alt="Figma" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/canva/00C4CC" width="45" height="45" alt="Canva" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/adobeillustrator/FF9A00" width="45" height="45" alt="Adobe Illustrator" />
+  &nbsp;&nbsp;&nbsp;
+  <img src="https://cdn.simpleicons.org/capcut/FFFFFF" width="45" height="45" alt="CapCut" />
 </p>
 
 **Programming Languages**
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=c,cpp,go" />
 </p>
 
 **Development Tools & Environment**
 
-<p>
+<p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
@@ -98,31 +101,6 @@
 - Guided and mentored new students throughout the orientation program.
 - Coordinated communication between participants and the organizing committee.
 - Supported participants and maintained group engagement.
-
----
-
-### GitHub Stats
-
-<div align="center">
-
-  <!-- GitHub Overview -->
-  <img width="49%"
-    src="https://github-readme-stats.vercel.app/api?username=khansa006&show_icons=true&hide_border=true&bg_color=1A1625&title_color=E6B8FF&text_color=E8DFF5&icon_color=FF9ACB&ring_color=FF9ACB"
-  />
-
-  <!-- Top Languages -->
-  <img width="49%"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=khansa006&layout=compact&hide_border=true&bg_color=1A1625&title_color=E6B8FF&text_color=E8DFF5"
-  />
-
-  <br><br>
-
-  <!-- GitHub Streak -->
-  <img width="70%"
-    src="https://streak-stats.demolab.com?user=khansa006&hide_border=true&background=1A1625&ring=FF9ACB&fire=E6B8FF&currStreakLabel=E6B8FF&sideLabels=E8DFF5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A99BBF"
-  />
-
-</div>
 
 ---
 
