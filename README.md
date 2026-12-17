@@ -1,56 +1,45 @@
 <div align="center">
-
-  <h1>Hi, I'm Khansa! 👋</h1>
-
-  <h3>UI/UX Designer | Creative Content | IT Enthusiast</h3>
+  <h1>Hi, I'm Khansa 👋</h1>
+  <p><strong>UI/UX Designer | Creative Content | IT Enthusiast</strong></p>
 
   <p>
-    <img src="https://img.shields.io/badge/Focus-UI%2FUX%20Design-E6B8FF?style=flat-square" />
-    <img src="https://img.shields.io/badge/Creative-Graphic%20Design-FF9ACB?style=flat-square" />
-    <img src="https://img.shields.io/badge/Domain-Information%20Technology-1A1625?style=flat-square" />
+    <img src="https://img.shields.io/badge/Focus-UI%2FUX%20Design-FF69B4?style=flat-square" />
+    <img src="https://img.shields.io/badge/Creative-Graphic%20Design-8A2BE2?style=flat-square" />
+    <img src="https://img.shields.io/badge/Domain-Information%20Technology-1f2328?style=flat-square" />
     <img src="https://img.shields.io/badge/Programming-C%20%7C%20C%2B%2B%20%7C%20Go-00ADD8?style=flat-square" />
   </p>
-
 </div>
 
 ---
 
 ### About Me
 
-- 🎓 Information Technology undergraduate at Telkom University.
-- 🎨 Interested in UI/UX Design, Graphic Design, and creative digital experiences.
-- 💻 Exploring the intersection of design and technology through programming.
+- 🎨 An Information Technology undergraduate with an interest in UI/UX Design and creative digital experiences.
+- 💻 Exploring the intersection of design and technology through programming and creative projects.
 - 🖌️ Experienced in creating visual content, social media designs, and event materials.
-- 📱 Experienced in social media management, content planning, and digital content production.
-- 🚀 Always excited to learn new technologies, explore creative ideas, and develop new skills.
+- 📱 Experienced in social media management, including content planning, production, and publication.
+- 🚀 Familiar with Figma, Canva, and CapCut for design and multimedia production.
+- 💡 Currently developing my skills in UI/UX Design, Graphic Design, and Software Development.
 
 ---
 
 ### Tech Stack & Tools
 
-### Tech Stack & Tools
-
 **Design & Creative Tools**
 
-<p align="left">
-  <img src="https://api.iconify.design/logos:figma.svg" width="50" height="50" alt="Figma" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://api.iconify.design/logos:canva.svg" width="50" height="50" alt="Canva" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://api.iconify.design/logos:adobe-illustrator.svg" width="50" height="50" alt="Adobe Illustrator" />
-  &nbsp;&nbsp;&nbsp;
-  <img src="https://api.iconify.design/simple-icons:capcut.svg?color=%23FFFFFF" width="50" height="50" alt="CapCut" />
+<p>
+  <img src="https://skillicons.dev/icons?i=figma,canva" />
 </p>
 
 **Programming Languages**
 
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=c,cpp,go" />
 </p>
 
-**Development Tools & Environment**
+**Tools & Environment**
 
-<p align="left">
+<p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
 </p>
 
@@ -59,50 +48,37 @@
 ### Experience
 
 **Open Library Telkom University**
-<br>
-*Student Staff | 2026 – Present*
-
-- Supporting library circulation services, including book lending and returns.
-- Assisting visitors with inquiries and supporting library programs and events.
-
-<br>
+- Student Staff
+- Supporting library services, visitor assistance, and library events.
 
 **Marketing Crew Telkom University**
-<br>
-*Graphic Design Division | September 2025 – September 2026*
-
-- Served as Person in Charge (PIC) of the university's TikTok account.
-- Managed content planning, production, and publication.
-- Collaborated with the marketing team on branding and audience engagement.
-
-<br>
+- Graphic Design Division
+- Person in Charge (PIC) of the university's TikTok account.
+- Content planning, production, and social media management.
 
 **East Java Student Leader Summit**
-<br>
-*Production, Design & Documentation (PDD) | December 2025 – May 2026*
-
-- Designed Instagram feed content and event visual materials.
-- Created certificates, polaroid frames, and supporting event assets.
-- Managed event photobooth operations.
-
-<br>
+- Production, Design & Documentation (PDD) Division
+- Designed Instagram content, event materials, and visual assets.
 
 **Tirto In Action**
-<br>
-*Multimedia Division | June – August 2022*
+- Multimedia Division
+- Created posters, Instagram feeds, photography, and event recap videos.
 
-- Documented organizational activities through photography and videography.
-- Created posters, Instagram feeds, and event recap videos.
+---
 
-<br>
+### GitHub Stats
 
-**ITERATION – Information Technology Student Orientation**
-<br>
-*Kafas (Student Facilitator) | September – October 2026*
+<div align="center">
 
-- Guided and mentored new students throughout the orientation program.
-- Coordinated communication between participants and the organizing committee.
-- Supported participants and maintained group engagement.
+  <img height="170em"
+    src="https://github-readme-stats.vercel.app/api?username=khansa006&show_icons=true&theme=dracula&hide_border=true"
+  />
+
+  <img height="170em"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=khansa006&layout=compact&theme=dracula&hide_border=true"
+  />
+
+</div>
 
 ---
 
@@ -120,14 +96,7 @@
 
 </div>
 
-<br>
-
 <div align="center">
-
+  <br>
   <i>"Designing experiences, creating ideas, and exploring technology."</i>
-
-  <br><br>
-
-  <img src="https://img.shields.io/badge/Made%20with-Creativity-FF9ACB?style=flat-square" />
-
 </div>
