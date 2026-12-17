@@ -1,3 +1,4 @@
+```html
 <div align="center">
   <h1>Hi, I'm Khansa 👋</h1>
   <p><strong>UI/UX Designer | Creative Content | IT Enthusiast</strong></p>
@@ -18,7 +19,7 @@
 - 💻 Exploring the intersection of design and technology through programming and creative projects.
 - 🖌️ Experienced in creating visual content, social media designs, and event materials.
 - 📱 Experienced in social media management, including content planning, production, and publication.
-- 🚀 Familiar with Figma, Canva, and CapCut for design and multimedia production.
+- 🚀 Familiar with Figma, Canva, Adobe Illustrator, and CapCut for creative content development.
 - 💡 Currently developing my skills in UI/UX Design, Graphic Design, and Software Development.
 
 ---
@@ -27,8 +28,14 @@
 
 **Design & Creative Tools**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=figma,canva" />
+<p align="left">
+  <img src="https://api.iconify.design/logos:figma.svg" width="45" height="45" alt="Figma" />
+  &nbsp;&nbsp;
+  <img src="https://api.iconify.design/logos:canva.svg" width="45" height="45" alt="Canva" />
+  &nbsp;&nbsp;
+  <img src="https://api.iconify.design/logos:adobe-illustrator.svg" width="45" height="45" alt="Adobe Illustrator" />
+  &nbsp;&nbsp;
+  <img src="https://api.iconify.design/simple-icons:capcut.svg?color=%23FFFFFF" width="45" height="45" alt="CapCut" />
 </p>
 
 **Programming Languages**
@@ -66,22 +73,6 @@
 
 ---
 
-### GitHub Stats
-
-<div align="center">
-
-  <img height="170em"
-    src="https://github-readme-stats.vercel.app/api?username=khansa006&show_icons=true&theme=dracula&hide_border=true"
-  />
-
-  <img height="170em"
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=khansa006&layout=compact&theme=dracula&hide_border=true"
-  />
-
-</div>
-
----
-
 ### Let's Connect
 
 <div align="center">
@@ -100,3 +91,4 @@
   <br>
   <i>"Designing experiences, creating ideas, and exploring technology."</i>
 </div>
+```
