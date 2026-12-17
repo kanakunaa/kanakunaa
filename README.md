@@ -28,16 +28,18 @@
 
 ### Tech Stack & Tools
 
+### Tech Stack & Tools
+
 **Design & Creative Tools**
 
 <p align="left">
-  <img src="https://cdn.simpleicons.org/figma/F24E1E" width="45" height="45" alt="Figma" />
+  <img src="https://api.iconify.design/logos:figma.svg" width="50" height="50" alt="Figma" />
   &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/canva/00C4CC" width="45" height="45" alt="Canva" />
+  <img src="https://api.iconify.design/logos:canva.svg" width="50" height="50" alt="Canva" />
   &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/adobeillustrator/FF9A00" width="45" height="45" alt="Adobe Illustrator" />
+  <img src="https://api.iconify.design/logos:adobe-illustrator.svg" width="50" height="50" alt="Adobe Illustrator" />
   &nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/capcut/FFFFFF" width="45" height="45" alt="CapCut" />
+  <img src="https://api.iconify.design/simple-icons:capcut.svg?color=%23FFFFFF" width="50" height="50" alt="CapCut" />
 </p>
 
 **Programming Languages**
