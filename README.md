@@ -1,26 +1,28 @@
-```html
 <div align="center">
-  <h1>Hi, I'm Khansa 👋</h1>
-  <p><strong>UI/UX Designer | Creative Content | IT Enthusiast</strong></p>
+
+  <h1>Hi, I'm Khansa! 👋</h1>
+
+  <h3>UI/UX Designer | Creative Content | IT Enthusiast</h3>
 
   <p>
-    <img src="https://img.shields.io/badge/Focus-UI%2FUX%20Design-FF69B4?style=flat-square" />
-    <img src="https://img.shields.io/badge/Creative-Graphic%20Design-8A2BE2?style=flat-square" />
-    <img src="https://img.shields.io/badge/Domain-Information%20Technology-1f2328?style=flat-square" />
+    <img src="https://img.shields.io/badge/Focus-UI%2FUX%20Design-E6B8FF?style=flat-square" />
+    <img src="https://img.shields.io/badge/Creative-Graphic%20Design-FF9ACB?style=flat-square" />
+    <img src="https://img.shields.io/badge/Domain-Information%20Technology-1A1625?style=flat-square" />
     <img src="https://img.shields.io/badge/Programming-C%20%7C%20C%2B%2B%20%7C%20Go-00ADD8?style=flat-square" />
   </p>
+
 </div>
 
 ---
 
 ### About Me
 
-- 🎨 An Information Technology undergraduate with an interest in UI/UX Design and creative digital experiences.
-- 💻 Exploring the intersection of design and technology through programming and creative projects.
+- 🎓 Information Technology undergraduate at Telkom University.
+- 🎨 Interested in UI/UX Design, Graphic Design, and creative digital experiences.
+- 💻 Exploring the intersection of design and technology through programming.
 - 🖌️ Experienced in creating visual content, social media designs, and event materials.
-- 📱 Experienced in social media management, including content planning, production, and publication.
-- 🚀 Familiar with Figma, Canva, Adobe Illustrator, and CapCut for creative content development.
-- 💡 Currently developing my skills in UI/UX Design, Graphic Design, and Software Development.
+- 📱 Experienced in social media management, content planning, and digital content production.
+- 🚀 Always excited to learn new technologies, explore creative ideas, and develop new skills.
 
 ---
 
@@ -28,14 +30,11 @@
 
 **Design & Creative Tools**
 
-<p align="left">
-  <img src="https://api.iconify.design/logos:figma.svg" width="45" height="45" alt="Figma" />
-  &nbsp;&nbsp;
-  <img src="https://api.iconify.design/logos:canva.svg" width="45" height="45" alt="Canva" />
-  &nbsp;&nbsp;
-  <img src="https://api.iconify.design/logos:adobe-illustrator.svg" width="45" height="45" alt="Adobe Illustrator" />
-  &nbsp;&nbsp;
-  <img src="https://api.iconify.design/simple-icons:capcut.svg?color=%23FFFFFF" width="45" height="45" alt="CapCut" />
+<p>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
+  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
+  <img src="https://img.shields.io/badge/Adobe%20Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white" />
+  <img src="https://img.shields.io/badge/CapCut-000000?style=for-the-badge&logo=capcut&logoColor=white" />
 </p>
 
 **Programming Languages**
@@ -44,7 +43,7 @@
   <img src="https://skillicons.dev/icons?i=c,cpp,go" />
 </p>
 
-**Tools & Environment**
+**Development Tools & Environment**
 
 <p>
   <img src="https://skillicons.dev/icons?i=git,github,vscode" />
@@ -55,21 +54,75 @@
 ### Experience
 
 **Open Library Telkom University**
-- Student Staff
-- Supporting library services, visitor assistance, and library events.
+<br>
+*Student Staff | 2026 – Present*
+
+- Supporting library circulation services, including book lending and returns.
+- Assisting visitors with inquiries and supporting library programs and events.
+
+<br>
 
 **Marketing Crew Telkom University**
-- Graphic Design Division
-- Person in Charge (PIC) of the university's TikTok account.
-- Content planning, production, and social media management.
+<br>
+*Graphic Design Division | September 2025 – September 2026*
+
+- Served as Person in Charge (PIC) of the university's TikTok account.
+- Managed content planning, production, and publication.
+- Collaborated with the marketing team on branding and audience engagement.
+
+<br>
 
 **East Java Student Leader Summit**
-- Production, Design & Documentation (PDD) Division
-- Designed Instagram content, event materials, and visual assets.
+<br>
+*Production, Design & Documentation (PDD) | December 2025 – May 2026*
+
+- Designed Instagram feed content and event visual materials.
+- Created certificates, polaroid frames, and supporting event assets.
+- Managed event photobooth operations.
+
+<br>
 
 **Tirto In Action**
-- Multimedia Division
-- Created posters, Instagram feeds, photography, and event recap videos.
+<br>
+*Multimedia Division | June – August 2022*
+
+- Documented organizational activities through photography and videography.
+- Created posters, Instagram feeds, and event recap videos.
+
+<br>
+
+**ITERATION – Information Technology Student Orientation**
+<br>
+*Kafas (Student Facilitator) | September – October 2026*
+
+- Guided and mentored new students throughout the orientation program.
+- Coordinated communication between participants and the organizing committee.
+- Supported participants and maintained group engagement.
+
+---
+
+### GitHub Stats
+
+<div align="center">
+
+  <!-- GitHub Overview -->
+  <img width="49%"
+    src="https://github-readme-stats.vercel.app/api?username=khansa006&show_icons=true&hide_border=true&bg_color=1A1625&title_color=E6B8FF&text_color=E8DFF5&icon_color=FF9ACB&ring_color=FF9ACB"
+  />
+
+  <!-- Top Languages -->
+  <img width="49%"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=khansa006&layout=compact&hide_border=true&bg_color=1A1625&title_color=E6B8FF&text_color=E8DFF5"
+  />
+
+  <br><br>
+
+  <!-- GitHub Streak -->
+  <img width="70%"
+    src="https://streak-stats.demolab.com?user=khansa006&hide_border=true&background=1A1625&ring=FF9ACB&fire=E6B8FF&currStreakLabel=E6B8FF&sideLabels=E8DFF5&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=A99BBF"
+  />
+
+</div>
 
 ---
 
@@ -87,8 +140,14 @@
 
 </div>
 
+<br>
+
 <div align="center">
-  <br>
+
   <i>"Designing experiences, creating ideas, and exploring technology."</i>
+
+  <br><br>
+
+  <img src="https://img.shields.io/badge/Made%20with-Creativity-FF9ACB?style=flat-square" />
+
 </div>
-```
